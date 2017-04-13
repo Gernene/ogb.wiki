@@ -1,0 +1,1 @@
+[Color Theme](https://color.adobe.com/cloud/aHR0cHM6Ly9jYy1hcGktYXNzZXRzLmFkb2JlLmlv/library/27800a1b-8c91-489c-b3e0-4aecbe32d44b/theme/2d97b4d0-d58e-4048-afbe-aa0266cf7ff2/)
