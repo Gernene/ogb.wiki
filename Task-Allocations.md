@@ -1,6 +1,6 @@
 Note:
-Multiple people can work on same feature.
-Everyone should share their thoughts on everything underlined!
+* Multiple people can work on same feature.
+* Everyone should share their thoughts on everything underlined!
 
 **Static pages:**
 * Home page - Natalie
