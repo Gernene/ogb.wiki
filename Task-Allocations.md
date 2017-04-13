@@ -2,38 +2,38 @@ Note:
 Multiple people can work on same feature.
 Everyone should share their thoughts on everything underlined!
 
-Static pages:
-Home page - Natalie
-About page -
-Help page -
-Contact page -
+**Static pages:**
+* Home page - Natalie
+* About page -
+* Help page -
+* Contact page -
 
-Dynamic pages:
-Search page -
-All users page -
-My commitments page -
-User profile -
-Category finder -
-My posts page -
-Detailed post page - Gernene
+**Dynamic pages:**
+* Search page -
+* All users page -
+* My commitments page -
+* User profile -
+* Category finder -
+* My posts page -
+* Detailed post page - Gernene
 
-Independent decorations/features:
-Buttons for categories/tags -
-Maybe universal styling (ex: navigation bar) (?) - Gernene
+**Independent decorations/features:**
+* Buttons for categories/tags -
+* Maybe universal styling (ex: navigation bar) (?) - Gernene
 
-Research for UX and UI:
+**Research for UX and UI:**
 Readability
 Accessibility of needed content
 Other features users want/need
 
-Reaching Out and Launch:
+**Reaching Out and Launch:**
 List some opportunities in posts
 Contact organizations
 Contact schools and academic platforms
 
-Other Things to Sort Out:
-Hosting
-Consistent site theme vs. slightly different individual pages
-Does everyone like the current theme? What can be modified to be better?
-Bootstrap vs. no Bootstrap
-Different home page for users and visitors?
+**Other Things to Sort Out:**
+* Hosting
+* Consistent site theme vs. slightly different individual pages
+* Does everyone like the current theme? What can be modified to be better?
+* Bootstrap vs. no Bootstrap
+* Different home page for users and visitors?
