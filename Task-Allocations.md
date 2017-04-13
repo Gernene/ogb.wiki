@@ -22,14 +22,14 @@ Everyone should share their thoughts on everything underlined!
 * Maybe universal styling (ex: navigation bar) (?) - Gernene
 
 **Research for UX and UI:**
-Readability
-Accessibility of needed content
-Other features users want/need
+* Readability
+* Accessibility of needed content
+* Other features users want/need
 
 **Reaching Out and Launch:**
-List some opportunities in posts
-Contact organizations
-Contact schools and academic platforms
+* List some opportunities in posts
+* Contact organizations
+* Contact schools and academic platforms
 
 **Other Things to Sort Out:**
 * Hosting
