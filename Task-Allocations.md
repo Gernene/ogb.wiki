@@ -9,12 +9,12 @@ Note:
 * Contact page -
 
 **Dynamic pages:**
-* Search page -
-* All users page -
-* My commitments page -
-* User profile -
+* Search page - Coded
+* All users page - 
+* My commitments page - Coded
+* User profile - Coded
 * Category finder -
-* My posts page -
+* My posts page - Coded
 * Detailed post page - Gernene
 
 **Independent decorations/features:**
