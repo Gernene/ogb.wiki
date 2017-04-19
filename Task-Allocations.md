@@ -15,11 +15,11 @@ Note:
 * User profile - Coded
 * Category finder -
 * My posts page - Coded
-* Detailed post page - Gernene
+* Detailed post page - Coded
 
 **Independent decorations/features:**
 * Buttons for categories/tags - Coded
-* Maybe universal styling (ex: navigation bar) (?) - Gernene
+* Maybe universal styling (ex: navigation bar) (?) - Coded
 
 **Research for UX and UI:**
 * Readability
