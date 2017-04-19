@@ -6,7 +6,7 @@ Note:
 * Home page - Natalie
 * About page -
 * Help page -
-* Contact page -
+* Contact page - Coded
 
 **Dynamic pages:**
 * Search page - Coded
@@ -18,7 +18,7 @@ Note:
 * Detailed post page - Gernene
 
 **Independent decorations/features:**
-* Buttons for categories/tags -
+* Buttons for categories/tags - Coded
 * Maybe universal styling (ex: navigation bar) (?) - Gernene
 
 **Research for UX and UI:**
